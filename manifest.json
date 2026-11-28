@@ -1,0 +1,14 @@
+{
+  "name": "Roll Chat",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Chat de rolagens sem animações.",
+  "icon": "https://eltopen.github.io/roll-chat/icon.svg",
+  "action": {
+    "title": "Roll Chat",
+    "icon": "https://eltopen.github.io/roll-chat/icon.svg",
+    "popover": "https://eltopen.github.io/roll-chat/index.html",
+    "width": 380,
+    "height": 520
+  }
+}
